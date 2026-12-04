@@ -1,6 +1,6 @@
 {
 	"name": "kirbydesk/kirbyblock-contactform",
-	"version": "1.1.2",
+	"version": "2.0.0",
 	"description": "Contact Form Block for Kirby CMS",
 	"type": "kirby-plugin",
 	"keywords": [
