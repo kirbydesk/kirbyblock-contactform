@@ -12,14 +12,15 @@
 	"authors": [
 		{
 			"name": "Christian Fickinger",
-      "email": "hello@kirbydesk.com",
-      "homepage": "https://kirbydesk.com"
+			"email": "hello@kirbydesk.com",
+			"homepage": "https://kirbydesk.com"
 		}
 	],
 	"extra": {
 		"installer-name": "kirbyblock-contactform"
 	},
 	"require": {
+		"getkirby/cms": "^6.0",
 		"getkirby/composer-installer": "^1.2",
 		"kirbydesk/kirby-pagewizard": "^1.5.1",
 		"kirbydesk/kirby-projectwizard": "^1.9.1"
